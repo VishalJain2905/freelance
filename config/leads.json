@@ -1,0 +1,9 @@
+[
+  {
+    "name": "Example Lead",
+    "email": "example@company.com",
+    "company": "Example Co",
+    "niche": "SaaS",
+    "notes": "They posted on LinkedIn about needing a React developer"
+  }
+]

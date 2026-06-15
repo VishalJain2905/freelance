@@ -1,0 +1,10 @@
+node_modules/
+.env
+config/telegram-session.txt
+config/whatsapp-session/
+config/*-storage.json
+config/telegram-discovered.json
+logs/
+pitches/
+sent-pitches/
+business-outreach/
